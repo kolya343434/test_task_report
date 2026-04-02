@@ -2,13 +2,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Data files (contain personal names; keep local)
-financial_data.csv
-prolongations.csv
-
-# Outputs
-prolongation_report_*.xlsx
-
 # Envs
 .venv/
 venv/
